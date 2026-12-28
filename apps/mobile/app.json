@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Namaste Auto Station",
+    "slug": "namaste-auto-station",
+    "scheme": "namasteauto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.dirgha.namasteautostation"
+    },
+    "android": {
+      "package": "com.dirgha.namasteautostation"
+    },
+    "plugins": ["expo-router"]
+  }
+}

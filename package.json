@@ -1,0 +1,21 @@
+{
+  "name": "namaste-auto-station",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Namaste Auto Station (@namaste.auto.station) — Digital Wash & Accessories Platform by Dirgha Technologies",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace=apps/web run dev",
+    "build:web": "npm --workspace=apps/web run build",
+    "typecheck:web": "npm --workspace=apps/web run typecheck",
+    "dev:mobile": "npm --workspace=apps/mobile run start",
+    "typecheck:mobile": "npm --workspace=apps/mobile run typecheck",
+    "test:shared": "npm --workspace=packages/shared run test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

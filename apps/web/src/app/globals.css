@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --brand-orange: #F26522;
+  --brand-orange-deep: #E85D04;
+  --brand-slate: #1E293B;
+  --brand-bg: #F8F9FA;
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: var(--brand-slate);
+  font-family: 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
